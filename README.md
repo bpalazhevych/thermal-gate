@@ -84,7 +84,8 @@ pause ends.
 |---|---|---|---|---|
 | Windows 11 | yes | NVIDIA | yes | yes |
 | Windows 10 | expected, untested | NVIDIA | yes | GPU only, untested |
-| Linux | no (`--require gpu_temp`) | NVIDIA, untested | untested | no |
+| Linux | no (`--require gpu_temp`) | NVIDIA, untested | yes | no |
+| macOS | no | no | no | no |
 
 ## Limits
 
